@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**Aritmetik operatörler** → [C](C/005_operators.c) · **Kullanıcıdan girdi alma** → [C++](C%2B%2B/003_user_input.cpp)
+**if-else: tek mi çift mi?** → [C](C/006_if_else.c) · **Not hesaplayıcı (else if)** → [C](C/007_grade_calculator.c)
 
 ## Dosya adlandırma
 
