@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**if-else: tek mi çift mi?** → [C](C/006_if_else.c) · **Not hesaplayıcı (else if)** → [C](C/007_grade_calculator.c)
+**Kullanıcıdan girdi alma** → [C#](C%23/003_user_input.cs)
 
 ## Dosya adlandırma
 

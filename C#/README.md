@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**Değişkenler** → [`002_variables.cs`](002_variables.cs)
+**Kullanıcıdan girdi alma** → [`003_user_input.cs`](003_user_input.cs)
