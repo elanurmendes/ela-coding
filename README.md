@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**Kullanıcıdan girdi alma** → [C#](C%23/003_user_input.cs)
+**if-else: pozitif/negatif ve tek/çift** → [C#](C%23/004_if_else.cs)
 
 ## Dosya adlandırma
 
