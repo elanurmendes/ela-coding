@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**if-else: pozitif/negatif ve tek/çift** → [C#](C%23/004_if_else.cs)
+**Yaş grubu (else if, &&)** → [C++](C%2B%2B/004_age_group.cpp)
 
 ## Dosya adlandırma
 

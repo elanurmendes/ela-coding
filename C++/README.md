@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**Kullanıcıdan girdi alma** → [`003_user_input.cpp`](003_user_input.cpp)
+**Yaş grubu (else if, &&)** → [`004_age_group.cpp`](004_age_group.cpp)
