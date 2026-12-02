@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**Yaş grubu (else if, &&)** → [C++](C%2B%2B/004_age_group.cpp)
+**for döngüsü** → [C](C/008_for_loop.c)
 
 ## Dosya adlandırma
 
