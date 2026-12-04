@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**for döngüsü** → [C](C/008_for_loop.c)
+**for döngüsü** → [Python](Python/006_for_loop.py)
 
 ## Dosya adlandırma
 
