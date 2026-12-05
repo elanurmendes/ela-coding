@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**for döngüsü** → [`008_for_loop.c`](008_for_loop.c)
+**while döngüsü** → [`009_while_loop.c`](009_while_loop.c)
