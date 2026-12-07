@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**while döngüsü** → [C](C/009_while_loop.c)
+**for döngüsü: çarpım tablosu** → [C#](C%23/005_multiplication_table.cs)
 
 ## Dosya adlandırma
 

@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**if-else: pozitif/negatif ve tek/çift** → [`004_if_else.cs`](004_if_else.cs)
+**for döngüsü: çarpım tablosu** → [`005_multiplication_table.cs`](005_multiplication_table.cs)
