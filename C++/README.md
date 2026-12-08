@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**Yaş grubu (else if, &&)** → [`004_age_group.cpp`](004_age_group.cpp)
+**for döngüsü: geri sayım** → [`005_countdown.cpp`](005_countdown.cpp)

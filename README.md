@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**for döngüsü: çarpım tablosu** → [C#](C%23/005_multiplication_table.cs)
+**geri sayım** → [C++](C%2B%2B/005_countdown.cpp) · **sayı tahmin oyunu** → [Python](Python/007_guess_the_number.py)
 
 ## Dosya adlandırma
 

@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**for döngüsü** → [`006_for_loop.py`](006_for_loop.py)
+**while döngüsü: sayı tahmin oyunu** → [`007_guess_the_number.py`](007_guess_the_number.py)
