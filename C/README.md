@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**while döngüsü** → [`009_while_loop.c`](009_while_loop.c)
+**do-while döngüsü** → [`010_do_while.c`](010_do_while.c)

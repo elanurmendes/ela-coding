@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**geri sayım** → [C++](C%2B%2B/005_countdown.cpp) · **sayı tahmin oyunu** → [Python](Python/007_guess_the_number.py)
+**do-while döngüsü** → [C](C/010_do_while.c) · **while döngüsü** → [C++](C%2B%2B/006_while_loop.cpp)
 
 ## Dosya adlandırma
 

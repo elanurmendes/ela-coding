@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**for döngüsü: geri sayım** → [`005_countdown.cpp`](005_countdown.cpp)
+**while döngüsü: basamak sayma** → [`006_while_loop.cpp`](006_while_loop.cpp)
