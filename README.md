@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**do-while döngüsü** → [C](C/010_do_while.c) · **while döngüsü** → [C++](C%2B%2B/006_while_loop.cpp)
+**switch-case** → [C](C/011_switch.c) · **while döngüsü** → [C#](C%23/006_while_loop.cs)
 
 ## Dosya adlandırma
 
