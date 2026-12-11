@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**while döngüsü: basamak sayma** → [`006_while_loop.cpp`](006_while_loop.cpp)
+**do-while döngüsü: tekrar oyna?** → [`007_do_while.cpp`](007_do_while.cpp)

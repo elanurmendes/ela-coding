@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**while döngüsü: basamak toplamı** → [`006_while_loop.cs`](006_while_loop.cs)
+**do-while döngüsü: 0 girilene kadar toplama** → [`007_do_while.cs`](007_do_while.cs)
