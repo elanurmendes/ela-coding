@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**diziler (arrays)** → [`012_arrays.c`](012_arrays.c)
+**metinler (strings / char dizisi)** → [`013_strings.c`](013_strings.c)

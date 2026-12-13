@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**diziler (arrays)** → [C](C/012_arrays.c) · **switch-case** → [C#](C%23/008_switch.cs)
+**metinler (strings)** → [C](C/013_strings.c) · **diziler (arrays)** → [C#](C%23/009_arrays.cs)
 
 ## Dosya adlandırma
 

@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**switch-case: ay numarasından mevsim** → [`008_switch.cs`](008_switch.cs)
+**diziler (arrays): en büyük ve en küçük sayı** → [`009_arrays.cs`](009_arrays.cs)
