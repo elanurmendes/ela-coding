@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**metinler (strings / char dizisi)** → [`013_strings.c`](013_strings.c)
+**fonksiyonlar (functions)** → [`014_functions.c`](014_functions.c)

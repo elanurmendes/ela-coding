@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**metinler (strings)** → [C](C/013_strings.c) · **diziler (arrays)** → [C#](C%23/009_arrays.cs)
+**fonksiyonlar (functions)** → [C](C/014_functions.c) · **while True + break** → [Python](Python/008_while_true_break.py)
 
 ## Dosya adlandırma
 

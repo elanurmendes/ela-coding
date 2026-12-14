@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**while döngüsü: sayı tahmin oyunu** → [`007_guess_the_number.py`](007_guess_the_number.py)
+**while True + break (do-while benzeri)** → [`008_while_true_break.py`](008_while_true_break.py)
