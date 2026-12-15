@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**fonksiyonlar (functions)** → [C](C/014_functions.c) · **while True + break** → [Python](Python/008_while_true_break.py)
+**listeler** → [Python](Python/009_lists.py) · **string'ler** → [Python](Python/010_strings.py) · **fonksiyonlar** → [Python](Python/011_functions.py)
 
 ## Dosya adlandırma
 
