@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**fonksiyonlar (functions)** → [`014_functions.c`](014_functions.c)
+**iç içe döngüler: yıldız üçgeni** → [`015_nested_loops.c`](015_nested_loops.c)

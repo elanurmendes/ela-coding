@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**listeler** → [Python](Python/009_lists.py) · **string'ler** → [Python](Python/010_strings.py) · **fonksiyonlar** → [Python](Python/011_functions.py)
+**iç içe döngüler** → [C](C/015_nested_loops.c) · **switch: hesap makinesi** → [C++](C%2B%2B/008_switch.cpp)
 
 ## Dosya adlandırma
 

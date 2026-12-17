@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**do-while döngüsü: tekrar oyna?** → [`007_do_while.cpp`](007_do_while.cpp)
+**switch: hesap makinesi** → [`008_switch.cpp`](008_switch.cpp)
