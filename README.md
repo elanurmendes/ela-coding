@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**iç içe döngüler** → [C](C/015_nested_loops.c) · **switch: hesap makinesi** → [C++](C%2B%2B/008_switch.cpp)
+**sözlükler (dictionaries)** → [Python](Python/012_dictionaries.py)
 
 ## Dosya adlandırma
 
