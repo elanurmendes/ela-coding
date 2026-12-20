@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**sözlükler (dictionaries)** → [Python](Python/012_dictionaries.py)
+**dizide en büyük ve en küçük** → [C](C/016_max_min.c)
 
 ## Dosya adlandırma
 

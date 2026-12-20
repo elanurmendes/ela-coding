@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**iç içe döngüler: yıldız üçgeni** → [`015_nested_loops.c`](015_nested_loops.c)
+**dizide en büyük ve en küçük (dizi + fonksiyon)** → [`016_max_min.c`](016_max_min.c)
