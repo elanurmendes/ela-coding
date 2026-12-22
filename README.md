@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**dizide en büyük ve en küçük** → [C](C/016_max_min.c)
+**string'ler: palindrom kontrolü** → [C#](C%23/010_strings.cs)
 
 ## Dosya adlandırma
 
