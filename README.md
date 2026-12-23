@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**string'ler: palindrom kontrolü** → [C#](C%23/010_strings.cs)
+**pointer'lar** → [C](C/017_pointers.c)
 
 ## Dosya adlandırma
 
