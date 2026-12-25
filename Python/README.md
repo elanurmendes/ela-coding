@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**sözlükler (dictionaries)** → [`012_dictionaries.py`](012_dictionaries.py)
+**hata yakalama (try / except)** → [`013_try_except.py`](013_try_except.py)

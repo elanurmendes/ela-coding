@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**struct'lar** → [C](C/018_structs.c)
+**hata yakalama (try / except)** → [Python](Python/013_try_except.py)
 
 ## Dosya adlandırma
 
