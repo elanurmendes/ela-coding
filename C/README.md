@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**pointer'lar ve swap** → [`017_pointers.c`](017_pointers.c)
+**struct'lar: öğrenci bilgileri** → [`018_structs.c`](018_structs.c)

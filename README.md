@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**pointer'lar** → [C](C/017_pointers.c)
+**struct'lar** → [C](C/018_structs.c)
 
 ## Dosya adlandırma
 
