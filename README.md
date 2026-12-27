@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**hata yakalama (try / except)** → [Python](Python/013_try_except.py)
+**vector'ler** → [C++](C%2B%2B/009_vectors.cpp)
 
 ## Dosya adlandırma
 
