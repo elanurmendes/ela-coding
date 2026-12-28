@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**vector'ler** → [C++](C%2B%2B/009_vectors.cpp)
+**metotlar** → [C#](C%23/011_methods.cs)
 
 ## Dosya adlandırma
 

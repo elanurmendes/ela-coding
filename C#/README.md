@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**string'ler: palindrom kontrolü** → [`010_strings.cs`](010_strings.cs)
+**metotlar** → [`011_methods.cs`](011_methods.cs)
