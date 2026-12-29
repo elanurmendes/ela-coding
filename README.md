@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**metotlar** → [C#](C%23/011_methods.cs)
+**iki boyutlu diziler: not tablosu** → [C](C/019_2d_arrays.c)
 
 ## Dosya adlandırma
 

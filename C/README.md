@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**struct'lar: öğrenci bilgileri** → [`018_structs.c`](018_structs.c)
+**iki boyutlu diziler: not tablosu** → [`019_2d_arrays.c`](019_2d_arrays.c)
