@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**metotlar** → [`011_methods.cs`](011_methods.cs)
+**listeler: alışveriş listesi** → [`012_lists.cs`](012_lists.cs)
