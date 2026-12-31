@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**listeler: alışveriş listesi** → [C#](C%23/012_lists.cs)
+**dosyalar: sayıları dosyaya yazma ve okuma** → [C](C/020_files.c)
 
 ## Dosya adlandırma
 
