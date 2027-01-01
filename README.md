@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**dosyalar: sayıları dosyaya yazma ve okuma** → [C](C/020_files.c)
+**dosyalar: alışveriş listesini dosyaya yazma ve okuma** → [Python](Python/014_files.py)
 
 ## Dosya adlandırma
 

@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**hata yakalama (try / except)** → [`013_try_except.py`](013_try_except.py)
+**dosyalar: alışveriş listesini dosyaya yazma ve okuma** → [`014_files.py`](014_files.py)
