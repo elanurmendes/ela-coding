@@ -12,7 +12,7 @@ Her dilin kendi klasörü var.
 
 ## Son çalışma
 
-**dosyalar: alışveriş listesini dosyaya yazma ve okuma** → [Python](Python/014_files.py)
+**sözlükler: kafe menüsü ve sipariş toplamı** → [C#](C%23/013_dictionaries.cs)
 
 ## Dosya adlandırma
 

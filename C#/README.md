@@ -2,4 +2,4 @@
 
 ## Son çalışma
 
-**listeler: alışveriş listesi** → [`012_lists.cs`](012_lists.cs)
+**sözlükler: kafe menüsü ve sipariş toplamı** → [`013_dictionaries.cs`](013_dictionaries.cs)
